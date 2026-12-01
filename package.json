@@ -1,0 +1,14 @@
+{
+  "name": "puzzlefern-logic-solvers",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency JavaScript logic puzzle solvers: Water Sort BFS, Lights Out GF(2) linear algebra, Nonogram O(N*K) line-logic verifier, and Killer Sudoku 511-subset cage partitions.",
+  "license": "MIT",
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/solvers.test.mjs"
+  },
+  "keywords": ["water-sort", "bfs", "lights-out", "gf2", "nonogram", "picross", "killer-sudoku", "puzzle-solver"],
+  "homepage": "https://puzzlefern.com/guides/",
+  "repository": "https://github.com/soler-yang/puzzlefern-logic-solvers"
+}
